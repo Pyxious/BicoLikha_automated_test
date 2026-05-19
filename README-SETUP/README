@@ -17,3 +17,4 @@ py test_helper.py
 py test_login.py
 py test_search.py
 py test_validation.py
+py test_order_cod.py

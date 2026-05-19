@@ -11,4 +11,6 @@ __pycache__/
 
 # Test data / Secrets
 test_credentials.txt
+automated_test_documentation.txt
+
 
