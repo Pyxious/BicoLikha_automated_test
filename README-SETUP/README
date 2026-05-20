@@ -1,20 +1,44 @@
-ensure you have mozilla firefox
+ADET: AUTOMATED TEST LAB ACTIVITY | BSIT 3B | Alcayde, Armero, Dayto
+# BicoLikha Automated Testing Setup
+
+## Prerequisites
+
+Ensure you have Mozilla Firefox installed.
+
+## Setup Instructions
 
 1. Start Apache and MySQL in your XAMPP Control Panel.
-2. Go to http://localhost/phpmyadmin.
-3. Create a new database named `bl_db_adet`.
-4. Click on the `bl_db_adet` database, go to the "Import" tab, and import the included `README-SETUP/bl_db_adet.sql` file.
-5. Ensure your BicoLikha Django server is running locally (run `python manage.py runserver` inside C:\Users\Justin\BicoLikha_adet).
 
-run in terminal within this test folder:
+2. Ensure your BicoLikha Django server is running locally by running:
+
+```bash
+python manage.py runserver
+```
+
+inside:
+
+```path in user's laptop(yours might be different when cloned)```
+
+```text
+C:\Users\Justin\BicoLikha_adet
+```
+
+3. Run the following command in the terminal within this test folder:
+
+```bash
 python -m pip install pytest selenium webdriver-manager
+```
 
-run these to check all files:
+## Run Test Files
 
-py error_handling_test.py
-py test_add_record.py
-py test_helper.py
-py test_login.py
-py test_search.py
-py test_validation.py
-py test_order_cod.py
+Run the following commands to check all test files:
+
+```bash
+py "source codes/error_handling_test.py"
+py "source codes/test_add_record.py"
+py "source codes/test_helper.py"
+py "source codes/test_login.py"
+py "source codes/test_search.py"
+py "source codes/test_validation.py"
+py "source codes/test_order_cod.py"
+```

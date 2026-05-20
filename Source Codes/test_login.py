@@ -38,16 +38,16 @@ try:
     current_url = driver.current_url.rstrip('/')
     if current_url == "http://127.0.0.1:8000" or current_url == "http://localhost:8000":
         print("Registration and Auto-Login Successful - PASSED")
-        os.makedirs("evidence", exist_ok=True)
-        driver.save_screenshot("evidence/evidence_login.png")
+        os.makedirs("Screenshots", exist_ok=True)
+        driver.save_screenshot("Screenshots/evidence_login.png")
         
         # Save credentials for search, validation, and CRUD tests to use
         with open("test_credentials.txt", "w") as f:
             f.write(f"{test_email}\n{test_pass}")
     else:
         print("Registration Failed - FAILED")
-        os.makedirs("evidence", exist_ok=True)
-        driver.save_screenshot("evidence/evidence_login_failed.png")
+        os.makedirs("Screenshots", exist_ok=True)
+        driver.save_screenshot("Screenshots/evidence_login_failed.png")
 
 finally:
     driver.quit()

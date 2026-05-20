@@ -38,8 +38,8 @@ try:
     except Exception as e:
         print(f"DEBUG: Failed to click Buy Now. Current URL: {driver.current_url}")
         print(f"DEBUG: Page source snippet: {driver.page_source[:1000]}")
-        os.makedirs("evidence", exist_ok=True)
-        driver.save_screenshot("evidence/evidence_order_cod_debug.png")
+        os.makedirs("Screenshots", exist_ok=True)
+        driver.save_screenshot("Screenshots/evidence_order_cod_debug.png")
         raise e
     time.sleep(2)
 
@@ -77,12 +77,12 @@ try:
     # 6. Verify successful placement
     if "Order Placed Successfully!" in driver.page_source:
         print("Order Placement via COD - PASSED")
-        os.makedirs("evidence", exist_ok=True)
-        driver.save_screenshot("evidence/evidence_order_cod.png")
+        os.makedirs("Screenshots", exist_ok=True)
+        driver.save_screenshot("Screenshots/evidence_order_cod.png")
     else:
         print("Order Placement via COD - FAILED")
-        os.makedirs("evidence", exist_ok=True)
-        driver.save_screenshot("evidence/evidence_order_cod_failed.png")
+        os.makedirs("Screenshots", exist_ok=True)
+        driver.save_screenshot("Screenshots/evidence_order_cod_failed.png")
 
 
 finally:

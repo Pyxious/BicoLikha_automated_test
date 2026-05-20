@@ -16,12 +16,12 @@ try:
     # Verify the result is visible in the page source or a product container
     if "Matcha" in driver.page_source:
         print("Search Function - PASSED")
-        os.makedirs("evidence", exist_ok=True)
-        driver.save_screenshot("evidence/evidence_search.png")
+        os.makedirs("Screenshots", exist_ok=True)
+        driver.save_screenshot("Screenshots/evidence_search.png")
     else:
         print("Search Function - FAILED")
-        os.makedirs("evidence", exist_ok=True)
-        driver.save_screenshot("evidence/evidence_search_failed.png")
+        os.makedirs("Screenshots", exist_ok=True)
+        driver.save_screenshot("Screenshots/evidence_search_failed.png")
 
 finally:
     driver.quit()

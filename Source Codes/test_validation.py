@@ -22,12 +22,12 @@ try:
     # Assert validation error message is displayed
     if "This email address is not registered in our system." in driver.page_source:
         print("Validation Check - PASSED")
-        os.makedirs("evidence", exist_ok=True)
-        driver.save_screenshot("evidence/evidence_validation.png")
+        os.makedirs("Screenshots", exist_ok=True)
+        driver.save_screenshot("Screenshots/evidence_validation.png")
     else:
         print("Validation Check - FAILED (No error shown)")
-        os.makedirs("evidence", exist_ok=True)
-        driver.save_screenshot("evidence/evidence_validation_failed.png")
+        os.makedirs("Screenshots", exist_ok=True)
+        driver.save_screenshot("Screenshots/evidence_validation_failed.png")
 
 finally:
     driver.quit()

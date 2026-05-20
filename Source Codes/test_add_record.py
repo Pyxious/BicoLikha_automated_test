@@ -51,12 +51,12 @@ try:
     # Verify that the database record was successfully added
     if "Your artist application has been submitted and is waiting for admin review." in driver.page_source:
         print("Record Added - PASSED")
-        os.makedirs("evidence", exist_ok=True)
-        driver.save_screenshot("evidence/evidence_crud.png")
+        os.makedirs("Screenshots", exist_ok=True)
+        driver.save_screenshot("Screenshots/evidence_crud.png")
     else:
         print("Record Not Added - FAILED")
-        os.makedirs("evidence", exist_ok=True)
-        driver.save_screenshot("evidence/evidence_crud_failed.png")
+        os.makedirs("Screenshots", exist_ok=True)
+        driver.save_screenshot("Screenshots/evidence_crud_failed.png")
 
 finally:
     driver.quit()

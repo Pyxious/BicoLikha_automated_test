@@ -21,12 +21,12 @@ try:
     # Verify that the system handles the error gracefully and shows the login issue message
     if "Please enter a correct username and password" in driver.page_source or "Sign in issue" in driver.page_source:
         print("Error Handling (Invalid Login) - PASSED")
-        os.makedirs("evidence", exist_ok=True)
-        driver.save_screenshot("evidence/evidence_error_handling.png")
+        os.makedirs("Screenshots", exist_ok=True)
+        driver.save_screenshot("Screenshots/evidence_error_handling.png")
     else:
         print("Error Handling (Invalid Login) - FAILED")
-        os.makedirs("evidence", exist_ok=True)
-        driver.save_screenshot("evidence/evidence_error_handling_failed.png")
+        os.makedirs("Screenshots", exist_ok=True)
+        driver.save_screenshot("Screenshots/evidence_error_handling_failed.png")
 
 finally:
     driver.quit()
